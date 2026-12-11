@@ -1,0 +1,23 @@
+# Build outputs & compiled binaries
+build/
+*.bin
+*.elf
+*.hex
+*.o
+*.d
+*.a
+
+# Exported Edge Impulse SDK archives (attach via GitHub Releases instead)
+*.zip
+
+# IDE & editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini

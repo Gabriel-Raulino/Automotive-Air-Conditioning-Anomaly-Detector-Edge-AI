@@ -37,13 +37,14 @@ Academic project developed for the **Special Topics I — Edge AI** course (Comp
   - `Arduino_LPS22HB`
   - `Arduino_APDS9960`
 
-**2. Export & Import the Edge Impulse Model Library**
+**2. Download & Import the Edge Impulse Model Library**
 
-The generated Edge Impulse SDK library (`Air_Conditioning_Anomaly_Detector_inferencing.h`) is kept out of Git to avoid committing thousands of generated SDK files. To reproduce it:
+The generated Edge Impulse SDK library (`Air_Conditioning_Anomaly_Detector_inferencing.h`) is kept out of Git to avoid committing thousands of generated SDK files. You can obtain the `.zip` archive in either of two ways:
 
-1. Open the public project on [Edge Impulse Studio](https://studio.edgeimpulse.com/public/1162010/latest) and click **Clone this project**.
-2. Go to **Deployment**, select **Arduino library**, keep **EON™ Compiler** and **Quantized (int8)** enabled, and click **Build** to download the `.zip` archive.
-3. In the Arduino IDE, go to **Sketch → Include Library → Add .ZIP Library...** and select the downloaded archive.
+- **Option A — Quick download (recommended, no Edge Impulse account required):** download the pre-built `Quantized (int8)` Arduino library `.zip` directly from the [GitHub Releases](https://github.com/Gabriel-Raulino/Automotive-Air-Conditioning-Anomaly-Detector-Edge-AI/releases/latest) page.
+- **Option B — Rebuild or retrain from source:** open the public project on [Edge Impulse Studio](https://studio.edgeimpulse.com/public/1162010/latest), click **Clone this project**, go to **Deployment** → **Arduino library** (with **EON™ Compiler** and **Quantized (int8)** enabled), and click **Build**.
+
+Once you have the `.zip` file, install it in the Arduino IDE via **Sketch → Include Library → Add .ZIP Library...**.
 
 **3. Flash & Monitor**
 
@@ -209,13 +210,14 @@ Trabalho final desenvolvido para a disciplina de **Tópicos Especiais I — IA n
   - `Arduino_LPS22HB`
   - `Arduino_APDS9960`
 
-**2. Exportar e Importar a Biblioteca do Modelo no Edge Impulse**
+**2. Baixar e Importar a Biblioteca do Modelo (Edge Impulse)**
 
-A biblioteca gerada pelo Edge Impulse (`Air_Conditioning_Anomaly_Detector_inferencing.h`) não é versionada diretamente no Git para evitar poluir o repositório com milhares de arquivos gerados do SDK. Para obtê-la:
+A biblioteca gerada pelo Edge Impulse (`Air_Conditioning_Anomaly_Detector_inferencing.h`) não é versionada diretamente no Git para evitar poluir o repositório com milhares de arquivos gerados do SDK. Você pode obter o arquivo `.zip` de duas formas:
 
-1. Acesse o projeto público no [Edge Impulse Studio](https://studio.edgeimpulse.com/public/1162010/latest) e clique em **Clone this project**.
-2. Vá em **Deployment**, selecione **Arduino library**, mantenha **EON™ Compiler** e **Quantized (int8)** marcados e clique em **Build** para baixar o `.zip`.
-3. Na Arduino IDE, acesse **Sketch → Incluir Biblioteca → Adicionar biblioteca .ZIP...** e selecione o arquivo baixado.
+- **Opção A — Download direto (recomendado, sem precisar de conta):** baixe o `.zip` pré-compilado (`Quantized int8`) diretamente na página de [Releases do GitHub](https://github.com/Gabriel-Raulino/Automotive-Air-Conditioning-Anomaly-Detector-Edge-AI/releases/latest).
+- **Opção B — Gerar novamente ou retreinar:** acesse o projeto público no [Edge Impulse Studio](https://studio.edgeimpulse.com/public/1162010/latest), clique em **Clone this project**, vá em **Deployment** → **Arduino library** (com **EON™ Compiler** e **Quantized (int8)** ativados) e clique em **Build**.
+
+Com o `.zip` baixado, instale na Arduino IDE em **Sketch → Incluir Biblioteca → Adicionar biblioteca .ZIP...**.
 
 **3. Compilar, Gravar e Monitorar**
 
